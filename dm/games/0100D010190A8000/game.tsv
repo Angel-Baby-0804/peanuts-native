@@ -1,15 +1,15 @@
-# PEANUTS: NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS, US release, Switch update 1.70 (v655360), SDK 14.3.0: the EU profile 01005A20190A6000 with this release's title ID; its note explains the keys.
-# The US 1.70's main has the EU 1.70's build ID; subsdk0 and sdk are the EU row's, and the phone built this release's dump with them.
+# PEANUTS: NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS, ASIA release, Switch update 1.70 (v655360), SDK 14.3.0: the ASIA profile 0100D010190A8000 with this release's title ID; its note explains the keys.
+# The ASIA 1.70's main has the US 1.70's build ID; subsdk0 and sdk are the US row's, and the phone built this release's dump with them.
 # CyberConnect2's NUCC engine on NVN; the Scaleform UI draws with OpenGL ES through EGL.
-# Copied from the EU profile (written there by scripts/build_ipa_from_nsp.py from the EU update's files); only the IDs, the ipa name and these first lines differ.
+# Copied from the US profile (written there by scripts/build_ipa_from_nsp.py from the US update's files); only the IDs, the ipa name and these first lines differ.
 
 # ---- Identity ----
-title_id	0100D2D0190A4000
-program_id	0100D2D0190A4000
+title_id	0100D010190A8000
+program_id	0100D010190A8000
 
 # ---- App ----
 name	NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS
-ipa	NARUTOXBORUTOUltimateNinjaSTORMCONNECTIONSUS.ipa
+ipa	NARUTOXBORUTOUltimateNinjaSTORMCONNECTIONSASIA.ipa
 app_category	public.app-category.games
 
 # ---- Versions ----
