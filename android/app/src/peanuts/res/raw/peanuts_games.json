@@ -4556,6 +4556,42 @@
       "aka": [],
       "profile": "dm/games/0100276009872000/game.tsv",
       "note": "dm/games/0100276009872000/README.md"
+    },
+    {
+      "titleId": "<title ID>",
+      "name": "<title ID>",
+      "since": "0.2.0",
+      "isNew": true,
+      "versions": [
+        ""
+      ],
+      "numbers": [
+        0
+      ]
+    },
+    {
+      "titleId": "<title ID>",
+      "name": "<title ID>",
+      "since": "0.2.0",
+      "isNew": true,
+      "versions": [
+        ""
+      ],
+      "numbers": [
+        0
+      ]
+    },
+    {
+      "titleId": "... builds a smaller APK",
+      "name": "... builds a smaller APK",
+      "since": "0.2.0",
+      "isNew": true,
+      "versions": [
+        ""
+      ],
+      "numbers": [
+        0
+      ]
     }
   ]
 }
